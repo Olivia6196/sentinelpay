@@ -72,14 +72,14 @@ export default function Sidebar() {
         key={item.href}
         href={item.href}
         onClick={() => setIsOpen(false)}
-        className={`flex items-center gap-3 px-5 py-2.5 rounded-2xl text-[0.92rem] transition-all duration-200 ${
+        className={`flex items-center gap-3 px-3.5 py-2.5 rounded-2xl text-[0.92rem] transition-all duration-200 ${
           isActive
             ? "bg-black/70 text-white/90 dark:bg-white/85 dark:text-blue-950 font-semibold shadow-md"
             : "hover:bg-black/10 dark:hover:bg-white/10 text-black dark:text-white hover:border hover:border-black/10"
-        } ${isCollapsed ? "justify-center" : ""}`}
+        } ${isCollapsed ? "justify-center px-1" : ""}`}
         title={isCollapsed ? item.name : ""}
       >
-        <Icon size={23} />
+        <Icon size={20} />
         {!isCollapsed && <>{item.name}</>}
       </Link>
     );
@@ -121,7 +121,7 @@ export default function Sidebar() {
       />
 
       <div
-        className={`h-full ${isCollapsed ? "w-20 px-2" : "w-52 px-5"} py-4 flex flex-col
+        className={`h-full ${isCollapsed ? "w-20 px-2" : "w-60 px-5"} py-4 flex flex-col
           fixed inset-y-0 left-0 z-50 transition-transform duration-300 ease-in-out
           ${isOpen ? "translate-x-0" : "-translate-x-full"}
           lg:relative lg:translate-x-0 lg:z-auto`}
@@ -141,12 +141,12 @@ export default function Sidebar() {
             {!isCollapsed && (
               <div>
                 <h1
-                  className="text-[1.2 5rem] font-bold tracking-tight text-black dark:text-white"
+                  className="text-[1.16rem] font-bold tracking-tight text-black dark:text-white"
                   style={{ fontFamily: "var(--font-dancing)" }}
                 >
                   SentinelPay
                 </h1>
-                <p className="text-blue-600 dark:text-blue-200 text-[0.5rem] -mt-1">
+                <p className="text-blue-600 dark:text-blue-200 text-[0.55rem] -mt-1">
                   TRANSACTION INTELLIGENCE
                 </p>
               </div>
@@ -180,9 +180,9 @@ export default function Sidebar() {
               className="hidden lg:flex justify-center w-full p-2 dark:hover:bg-white/10 rounded-xl transition-colors text-black/90 hover:bg-black/10 dark:text-white/70 dark:hover:text-white"
             >
               {isCollapsed ? (
-                <ChevronsRight size={18} />
+                <ChevronsRight size={20} />
               ) : (
-                <ChevronsLeft size={18} />
+                <ChevronsLeft size={20} />
               )}
             </button>
           </div>

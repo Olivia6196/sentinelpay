@@ -22,7 +22,7 @@ export default function NotFound() {
 
         <div className="mt-8 flex justify-center gap-4">
           <Link
-            href= "/"
+            href= "/dashboard"
             className="px-6 py-3 rounded-lg bg-red-600 font-semibold text-amber-50 hover:bg-green-700 transition duration-300 ease-in-out"
           >
             Go Back Home
